@@ -40,6 +40,14 @@ export const skillCategories: SkillCategory[] = [
     ]
   },
   {
+    title: "Cloud Computing",
+    description: "Independent study of cloud computing with Amazon Web Services.",
+    iconName: "Cloud",
+    skills: [
+      { name: "Amazon Web Services (AWS) — ongoing self-study", level: "Learning", iconName: "Cloud" }
+    ]
+  },
+  {
     title: "Engineering & Applied Areas",
     description: "Specialized competencies in user research, artificial intelligence, and software lifecycle.",
     iconName: "Brain",

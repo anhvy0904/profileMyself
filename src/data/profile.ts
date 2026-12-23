@@ -11,9 +11,7 @@ export const profileData = {
   location: "Da Nang, Vietnam",
   
   headline: "Building technology with curiosity, purpose, and impact.",
-  tagline: "Computer Science student at Vietnam-Korea University of Information and Communication Technology, passionate about software engineering, AI, UI/UX, and building useful digital experiences.",
-  
-  coreMessage: "I am a Computer Science student who learns by building, enjoys solving problems with technology, and wants to create systems that are useful to people.",
+  resumeSummary: "I’m a Computer Science student at VKU. I explore new technologies by building tools I use, like a Japanese study site for JLPT N3 practice. I’m learning Amazon Web Services (AWS) on my own and looking for an opportunity to help a team deploy and maintain an application on AWS.",
   
   languages: [
     {

@@ -9,6 +9,7 @@ import {
   Code2,
   Layout,
   Database,
+  Cloud,
   Brain,
   Briefcase,
   Terminal,
@@ -39,6 +40,7 @@ export const Skills: React.FC = () => {
     Code2: <Code2 className="w-5 h-5 text-[#FF9137]" />,
     Layout: <Layout className="w-5 h-5 text-[#0d9488]" />,
     Database: <Database className="w-5 h-5 text-[#d97706]" />,
+    Cloud: <Cloud className="w-5 h-5 text-[#005a9c]" />,
     Brain: <Brain className="w-5 h-5 text-[#0f766e]" />,
     Briefcase: <Briefcase className="w-5 h-5 text-[#ea580c]" />,
   };

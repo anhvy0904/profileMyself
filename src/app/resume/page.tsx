@@ -77,7 +77,7 @@ export default function ResumePage() {
 
             {/* Profile Summary */}
             <p className="mt-4 text-xs sm:text-sm text-slate-700 leading-relaxed max-w-3xl">
-              {profileData.coreMessage} {profileData.tagline}
+              {profileData.resumeSummary}
             </p>
           </header>
 
@@ -170,7 +170,7 @@ export default function ResumePage() {
             </h2>
             <div className="space-y-2 text-xs">
               {skillCategories.map((cat) => (
-                <div key={cat.title} className="flex flex-col sm:flex-row sm:items-baseline gap-1">
+                <div key={cat.title} className="flex flex-col sm:flex-row sm:items-baseline gap-1 print:break-inside-avoid">
                   <span className="font-bold text-slate-900 min-w-[170px] shrink-0">
                     {cat.title}:
                   </span>
