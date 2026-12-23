@@ -1,13 +1,13 @@
 import type { Metadata, Viewport } from "next";
+import "@fontsource-variable/dm-sans";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { profileData } from "@/data/profile";
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f8fafc" },
-    { media: "(prefers-color-scheme: dark)", color: "#090d16" },
+    { media: "(prefers-color-scheme: light)", color: "#f2f9fd" },
+    { media: "(prefers-color-scheme: dark)", color: "#091b2b" },
   ],
   width: "device-width",
   initialScale: 1,
@@ -62,7 +62,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth" suppressHydrationWarning>
+    <html lang="en" id="top" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <script
           dangerouslySetInnerHTML={{
@@ -80,7 +80,7 @@ export default function RootLayout({
         />
       </head>
       <body
-        className="font-sans antialiased bg-background text-foreground selection:bg-[#FFCC4D] selection:text-slate-950 min-h-screen flex flex-col"
+        className="antialiased min-h-screen flex flex-col"
       >
         <Navbar />
         <div className="flex-1">{children}</div>

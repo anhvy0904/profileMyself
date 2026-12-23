@@ -1,0 +1,102 @@
+.pass {
+  position: relative;
+  justify-self: center;
+  width: 15em;
+  height: 21em;
+  font-size: clamp(13px, min(1.54vw, 2.36svh), 23px);
+  transform: rotate(10deg);
+  color: #102536;
+  user-select: none;
+}
+
+.card {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: .94em;
+  text-align: center;
+  background: white;
+  box-shadow:
+    inset 0 0 0 1px #fff,
+    1px 2px 1px #bcced8,
+    .25em .55em .65em #17496d18,
+    1.1em 1.65em 1.7em -.35em #17496d33;
+}
+
+.slot {
+  margin: 1.05em auto .35em;
+  width: 3.4em;
+  height: .52em;
+  border-radius: 1em;
+  background: var(--background);
+  box-shadow: inset 1px 2px 4px #0a253e73, 0 1px 0 #fff;
+}
+
+.strap {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  bottom: calc(100% + 2.1em);
+  transform: translateX(-50%) rotate(-4deg);
+  transform-origin: bottom center;
+  height: 100vh;
+  width: 2.55em;
+  border-radius: 0 0 .38em .38em;
+  background:
+    repeating-linear-gradient(14deg, #0011292e 0 .035em, transparent .04em .105em),
+    repeating-linear-gradient(90deg, #ffffff1f 0 .025em, transparent .04em .1em),
+    url("/images/profile/strap.svg") center bottom .58em / 1.65em 3.3em repeat-y,
+    linear-gradient(90deg, #00497e, #0066af 9%, #005a9c 80%, #004d84);
+  box-shadow: inset .07em 0 .08em #ffffff59, inset -.09em -.08em .15em #01224594,
+    .5em .45em .65em #17496d24;
+}
+
+.strap::after {
+  content: "";
+  position: absolute;
+  inset: auto .12em .22em;
+  height: .21em;
+  border-block: 1px dashed #09294491;
+}
+
+.clip {
+  position: absolute;
+  z-index: 1;
+  width: 3.2em;
+  left: 50%;
+  transform: translateX(-50%);
+  top: -3.27em;
+  filter: drop-shadow(2px 3px 2px #10253644);
+}
+
+.portrait { width: 100%; clip-path: inset(0 0 1.5%); }
+.name { font-size: 2.02em; font-weight: 800; letter-spacing: -.065em; line-height: 1.12; }
+.role { font-size: .78em; font-weight: 550; letter-spacing: -.025em; margin-top: .25em; }
+.base {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 1.05em 1.25em 0;
+  padding-top: .68em;
+  border-top: 1px dashed #bac9d5;
+}
+.base svg { width: 2em; }
+.barcode {
+  width: 7.1em;
+  height: 1.3em;
+  background: repeating-linear-gradient(90deg, currentColor 0 .08em, transparent .08em .18em,
+    currentColor .18em .24em, transparent .24em .35em, currentColor .35em .54em,
+    transparent .54em .65em, currentColor .65em .7em, transparent .7em .77em,
+    currentColor .77em .9em, transparent .9em 1.05em);
+}
+
+@media (max-width: 1240px), (max-aspect-ratio: 6/5) {
+  .strap { transform: translateX(-50%) rotate(-10deg); }
+}
+
+@media (max-width: 740px) {
+  .pass {
+    order: -1;
+    font-size: clamp(9px, min(2.8vw, 1.38svh), 14px);
+  }
+}

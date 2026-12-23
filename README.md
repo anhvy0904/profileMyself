@@ -14,7 +14,7 @@
 
 Welcome to the personal engineering portfolio of **Nguyen Thi Anh Vy** (グエン・ティ・アイン・ヴィ). 
 
-This website is built with a bright, vibrant, and modern design language, showcasing technical competencies, research achievements, hackathon awards, practical project case studies, and a printable web resume.
+This website is built with a minimal layout and a coastal blue palette matching my GitHub profile, showcasing technical competencies, research achievements, hackathon awards, practical project case studies, and a printable web resume.
 
 ---
 
@@ -36,7 +36,7 @@ This website is built with a bright, vibrant, and modern design language, showca
 | Domain | Technologies |
 | :--- | :--- |
 | **Frontend & Framework** | Next.js 15 (App Router), React 19, TypeScript |
-| **Styling & Design** | Tailwind CSS, Lucide Icons, Glassmorphism, Warm Mesh Gradients |
+| **Styling & Design** | Tailwind CSS, Lucide Icons, CSS Modules, DM Sans |
 | **Backend & AI Stack** | Node.js / Express, Python (FastAPI, PyTorch, OpenCV), Flutter |
 | **Databases & DevOps** | PostgreSQL, Supabase, Firebase, Git / GitHub |
 

@@ -78,7 +78,7 @@ export const profileData = {
   },
 
   avatar: {
-    src: "/images/profile/avatar-placeholder.jpg",
+    src: "/images/profile/avatar.jpg",
     fallback: "/images/profile/avatar-placeholder.svg",
     alt: "Nguyen Thi Anh Vy - Computer Science Student"
   },
