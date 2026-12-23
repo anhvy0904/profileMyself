@@ -1,11 +1,15 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { profileData } from "@/data/profile";
+import { DragonBridge } from "./DragonBridge";
 
 export function About() {
   return (
     <section id="about" className="content-section page-width split-section">
-      <h2>About me</h2>
+      <div>
+        <h2>About me</h2>
+        <DragonBridge />
+      </div>
       <div className="prose">
         <p>
           I’m {profileData.name}, a Computer Science student at {profileData.university} in {profileData.location}.
