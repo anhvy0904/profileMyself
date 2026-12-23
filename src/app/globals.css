@@ -100,7 +100,7 @@ a:hover, button:hover { color: var(--accent); }
 }
 
 .intro h1, .content-section h2, .case h1 {
-  font-size: clamp(45px, min(6.2vw, 10svh), 102px);
+  font-size: clamp(38px, min(5.1vw, 8.4svh), 84px);
   font-weight: 730;
   line-height: 1.01;
   letter-spacing: -.066em;
@@ -124,7 +124,7 @@ a:hover, button:hover { color: var(--accent); }
   font-size: clamp(16px, 1.31vw, 21px);
   line-height: 1.55;
 }
-.intro p { max-width: 25em; margin-block: 1.3em 1.65em; }
+.intro p { max-width: 27em; margin-block: 1.3em 1.65em; text-wrap: pretty; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
 .pill {
   display: inline-flex;
@@ -224,7 +224,7 @@ body:has(.dock) .site-footer { padding-bottom: 95px; }
   .hero { padding-block: max(86px, 11svh) calc(84px + var(--dock-bottom)); }
   .hero-inner { grid-template-columns: 1fr; justify-items: center; gap: clamp(29px, 5svh, 60px); }
   .intro { text-align: center; }
-  .intro h1 { font-size: clamp(37px, min(11.25vw, 6.4svh), 60px); }
+  .intro h1 { font-size: min(9.1vw, 5.6svh, 54px); }
   .intro p { font-size: 15px; margin: 1.12em auto 1.4em; max-width: min(26em, 100%); text-wrap: balance; }
   .intro .actions { justify-content: center; }
   .actions { gap: 10px; }
@@ -241,7 +241,7 @@ body:has(.dock) .site-footer { padding-bottom: 95px; }
 @media (max-width: 740px) and (max-height: 680px) {
   .hero { padding-top: 70px; }
   .hero-inner { gap: 24px; }
-  .intro h1 { font-size: 36px; }
+  .intro h1 { font-size: min(9vw, 32px); }
   .intro p { margin-block: 12px 16px; font-size: 14px; }
   .intro .pill { padding-inline: 1em; }
 }

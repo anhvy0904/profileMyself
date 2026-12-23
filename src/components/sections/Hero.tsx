@@ -11,11 +11,13 @@ export function Hero() {
           <h1 id="intro">
             Hi, I&apos;m {profileData.nickname}.<br />
             I love using tech<br />
-            <span>to spread joy.</span>
+            to brighten your day<br />
+            <span>and make you smile.</span>
           </h1>
           <p>
-            I’m a Computer Science student at {profileData.universityShort} exploring
-            applied AI, mobile development, and accessible design.
+            I study Computer Science at {profileData.universityShort} and learn best by
+            building things. I’m teaching myself AWS and would love to use it
+            on a real-world project.
           </p>
           <div className="actions">
             <a className="pill primary" href="#projects">View projects <ArrowDownRight /></a>
