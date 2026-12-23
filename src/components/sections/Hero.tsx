@@ -9,9 +9,9 @@ export function Hero() {
       <div className="page-width hero-inner">
         <div className="intro">
           <h1 id="intro">
-            Hi, I’m {profileData.nickname}.<br />
-            I build apps for<br />
-            <span>everyday life.</span>
+            Hi, I&apos;m {profileData.nickname}.<br />
+            I love using tech<br />
+            <span>to spread joy.</span>
           </h1>
           <p>
             I’m a Computer Science student at {profileData.universityShort} exploring
