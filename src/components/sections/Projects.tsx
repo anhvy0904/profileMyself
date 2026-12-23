@@ -14,6 +14,7 @@ export function Projects() {
               <h3>{project.title}</h3>
               <span className="project-type">{project.category}</span>
               <ArrowUpRight />
+              <p>{project.listingSummary}</p>
             </Link>
           </li>
         ))}

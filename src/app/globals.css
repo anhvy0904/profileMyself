@@ -164,14 +164,21 @@ a:hover, button:hover { color: var(--accent); }
   display: grid;
   grid-template-columns: 5% 1fr auto auto;
   align-items: center;
-  gap: 2vw;
+  gap: 8px 2vw;
   border-top: 1px solid var(--line);
-  padding-block: clamp(25px, 3vw, 45px);
+  padding-block: clamp(24px, 2.2vw, 36px);
 }
 .project-number { color: var(--accent); font-variant-numeric: tabular-nums; }
 .project-type, .project-number { font-weight: 550; font-size: 15px; }
 .project-type { color: var(--muted); }
 .project-list h3 { font-weight: 630; font-size: clamp(24px, 2.6vw, 41px); line-height: 1.15; letter-spacing: -.045em; }
+.project-list p {
+  grid-column: 2 / 4;
+  color: var(--muted);
+  font-size: clamp(15px, 1.2vw, 18px);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
 .project-list svg { color: var(--accent); width: 30px; height: 30px; transition: transform .2s; }
 .project-list a:hover svg { transform: translate(3px, -3px); }
 
@@ -230,7 +237,7 @@ body:has(.dock) .site-footer { padding-bottom: 95px; }
   .actions { gap: 10px; }
   .pill { font-size: 14px; padding: .9em 1.3em; gap: .5em; }
   .split-section { grid-template-columns: 1fr; gap: 30px; }
-  .project-list a { grid-template-columns: auto 1fr auto; gap: 8px 16px; }
+  .project-list a { grid-template-columns: 20px 1fr auto; gap: 8px 16px; }
   .project-number { grid-row: span 2; align-self: start; margin-top: 4px; }
   .project-type { grid-column: 2; grid-row: 2; font-size: 14px; }
   .project-list svg { grid-row: span 2; width: 24px; height: 24px; }

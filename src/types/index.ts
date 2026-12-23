@@ -11,6 +11,7 @@ export interface Project {
     rank: string;
     year: string;
   };
+  listingSummary: string;
   shortDescription: string;
   fullOverview: string;
   purpose: string;
