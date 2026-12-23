@@ -1,4 +1,5 @@
 import { profileData } from "@/data/profile";
+import { SwingingPass } from "./SwingingPass";
 import styles from "./ProfilePass.module.css";
 
 // The clip follows the foreground portrait in the original 2048 × 1365 photo.
@@ -56,19 +57,18 @@ function Clip() {
 
 export function ProfilePass() {
   return (
-    <figure className={styles.pass} role="img" aria-label={profileData.avatar.alt}>
-      <div className={styles.strap} />
+    <SwingingPass label={profileData.avatar.alt}>
       <Clip />
-      <div className={styles.card}>
-        <div className={styles.slot} />
+      <span className={styles.card}>
+        <span className={styles.slot} />
         <Portrait />
-        <div className={styles.name}>{profileData.nickname}</div>
-        <div className={styles.role}>{profileData.major} · {profileData.universityShort}</div>
-        <div className={styles.base}>
+        <span className={styles.name}>{profileData.nickname}</span>
+        <span className={styles.role}>{profileData.major} · {profileData.universityShort}</span>
+        <span className={styles.base}>
           <span className={styles.barcode} />
           <svg viewBox="0 0 52 42"><use href="/favicon.svg#wave" /></svg>
-        </div>
-      </div>
-    </figure>
+        </span>
+      </span>
+    </SwingingPass>
   );
 }

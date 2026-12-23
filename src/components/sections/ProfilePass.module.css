@@ -4,10 +4,30 @@
   width: 15em;
   height: 21em;
   font-size: clamp(13px, min(1.54vw, 2.36svh), 23px);
-  transform: rotate(10deg);
   color: #102536;
   user-select: none;
+  z-index: 1;
 }
+
+.badge {
+  --rest-tilt: 10deg;
+  --strap-tilt: 6deg;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: .94em;
+  transform: rotate(var(--rest-tilt));
+  cursor: grab;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: none;
+}
+
+.badge:hover { color: inherit; }
+.badge:active { cursor: grabbing; }
+.badge > * { pointer-events: none; }
+.slot, .name, .role { display: block; }
 
 .card {
   position: absolute;
@@ -37,9 +57,9 @@
   z-index: 2;
   left: 50%;
   bottom: calc(100% + 2.1em);
-  transform: translateX(-50%) rotate(-4deg);
+  transform: translateX(-50%) rotate(calc(var(--strap-tilt) - var(--rest-tilt)));
   transform-origin: bottom center;
-  height: 100vh;
+  height: max(100vh, 45em);
   width: 2.55em;
   border-radius: 0 0 .38em .38em;
   background:
@@ -91,7 +111,7 @@
 }
 
 @media (max-width: 1240px), (max-aspect-ratio: 6/5) {
-  .strap { transform: translateX(-50%) rotate(-10deg); }
+  .badge { --strap-tilt: 0deg; }
 }
 
 @media (max-width: 740px) {
