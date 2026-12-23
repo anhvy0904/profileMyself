@@ -12,8 +12,7 @@ export function About() {
         </p>
         <p>
           I enjoy exploring new technologies, and I learn best by building things.
-          While preparing for the JLPT N3, I built a{" "}
-          <a href="https://websitereviewjlpt.vercel.app/">Japanese study site</a>{" "}
+          While preparing for the JLPT N3, I built a Japanese study site
           to review my mistakes and practice translating sentences.
         </p>
         <p>
