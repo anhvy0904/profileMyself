@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { profileData } from "@/data/profile";
 import { educationData } from "@/data/education";
-import { competitionAchievements, certifications, digitalBadges } from "@/data/achievements";
+import { competitionAchievements, certifications } from "@/data/achievements";
 import { projectsData } from "@/data/projects";
 import { skillCategories } from "@/data/skills";
 import { internationalActivities } from "@/data/activities";
@@ -123,7 +123,7 @@ export default function ResumePage() {
             </div>
           </section>
 
-          {/* 3. Certifications & Badges */}
+          {/* 3. Certifications */}
           <section className="mb-8">
             <h2 className="text-sm font-bold uppercase tracking-wider text-slate-900 border-b border-sky-200 pb-1.5 mb-3">
               Certifications &amp; Language Credentials
@@ -134,13 +134,6 @@ export default function ResumePage() {
                   <div className="font-bold text-slate-900">{cert.title}</div>
                   <div className="text-[#005a9c] font-bold">{cert.rank} ({cert.date})</div>
                   <div className="text-[11px] text-slate-600 mt-0.5">{cert.organization}</div>
-                </div>
-              ))}
-              {digitalBadges.map((b) => (
-                <div key={b.id} className="p-3 bg-sky-50/50 rounded-lg print:break-inside-avoid">
-                  <div className="font-bold text-slate-900">{b.title}</div>
-                  <div className="text-[#005a9c] font-bold">{b.rank} ({b.date})</div>
-                  <div className="text-[11px] text-slate-600 mt-0.5">{b.organization}</div>
                 </div>
               ))}
             </div>

@@ -20,7 +20,7 @@ function Portrait() {
         <path d="M29 49q12-4 18 3 3-12 15-15M68 38q8-3 13 1 3-7 10-9M243 47q8-1 11 4 5-6 13-6" />
       </g>
       <g transform="translate(-138 -33) scale(.24)" clipPath="url(#portrait)">
-        <image href={profileData.avatar.src} width="2048" height="1365" style={{ filter: "grayscale(1) contrast(1.12)" }} />
+        <image href={profileData.avatar.src} width="2048" height="1365" />
       </g>
       <path fill="#a0e0ef" d="M0 178Q55 162 123 191T300 167V222H0Z" />
       <path fill="#60c1e5" d="M0 194Q48 211 148 184T300 189V222H0Z" />
