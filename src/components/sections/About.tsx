@@ -11,14 +11,15 @@ export function About() {
           I’m {profileData.name}, a Computer Science student at {profileData.university} in {profileData.location}.
         </p>
         <p>
-          I like turning things I’m learning into tools I can use. While studying for
-          the JLPT N3, I built a <a href="https://websitereviewjlpt.vercel.app/">Japanese study site</a> to
-          revisit mistakes and practice translating sentences.
+          I enjoy exploring new technologies, and I learn best by building things.
+          While preparing for the JLPT N3, I built a{" "}
+          <a href="https://websitereviewjlpt.vercel.app/">Japanese study site</a>{" "}
+          to review my mistakes and practice translating sentences.
         </p>
         <p>
-          I’m also interested in how people with different needs use software.
-          For Color Blindness Assistant, I researched how jobs rely on color
-          so students could explore careers that fit them.
+          Right now, I’m learning Amazon Web Services (AWS) on my own.
+          I’d love to contribute to a real-world AWS project and learn how
+          teams deploy an app and keep it running as more people use it.
         </p>
         <p>Away from my laptop, I’m usually reading or out hiking.</p>
         <Link className="pill" href="/resume">View resume <ArrowUpRight /></Link>
